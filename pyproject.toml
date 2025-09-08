@@ -1,0 +1,18 @@
+[project]
+name = "wizard"
+version = "0.1.0"
+description = "A simulation of the trick taking card game Wizard"
+
+[tool.pytest.ini_options]
+
+dependencies = [
+    "rich",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+pythonpath = ["src"]
+testpaths = ["tests"]
